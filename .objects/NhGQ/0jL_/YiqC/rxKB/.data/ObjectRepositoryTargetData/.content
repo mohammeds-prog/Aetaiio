@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="02IkRnyNWEi78isOUS9qtQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/eligibility/EligSearchPage" CVScreenId="d88186b8-ad80-4d6e-b6d4-b0ed85a09231" CvElementArea="871, 738, 144, 29" CvType="InputBox" DesignTimeRectangle="873, 739, 140, 26" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='inputPatientDob' tag='INPUT' type='text' class='span2  valid   valid ' placeholder='mm/dd/yyyy' aaname='Date of Birth ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="936d4ea1-2f6c-4d62-bcc8-41aa5ccf0e49" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Start Eligibility' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d88186b8-ad80-4d6e-b6d4-b0ed85a09231" CvTextArea="872, 722, 82, 12" CvTextArgument="Date of Birth *" CvType="Text" DesignTimeRectangle="873, 719, 220, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Date of Birth ' tag='LABEL' type='' class='control-label' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Date of Birth' /&gt;" Guid="8b8a808c-47a6-4ddc-a63c-58b268205d58" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="60ac6a057652d9d9bf3fb1048ba8fc85.png" xmlns="">06-a4ZjorKU6BFvo-7l3HAw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

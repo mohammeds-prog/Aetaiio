@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Continue",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "s3M-6Yr-kUaFpRD5mcv73w",
+  "Reference": "PjwzYCNVLky9bKTzm76YzA/s3M-6Yr-kUaFpRD5mcv73w",
+  "ParentRef": "PjwzYCNVLky9bKTzm76YzA/YiqCH75XVku1reSzXtslEA",
+  "Created": "2025-10-23T20:59:05.5553794Z",
+  "Updated": "2025-10-23T20:59:05.5553794Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

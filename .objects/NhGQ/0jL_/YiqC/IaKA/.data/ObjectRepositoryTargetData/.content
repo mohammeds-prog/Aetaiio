@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uVNbDTnYb0mj_-cZrkbXQg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="d813326b-2c6f-424c-8863-60ac38ad84c0" CvTextArea="520, 767, 427, 18" CvTextArgument="Service Level Benefits - In and Out of Network" CvType="Text" DesignTimeRectangle="521, 764, 1128, 28" FuzzySelectorArgument="&lt;webctrl type='' tag='LEGEND' class='legend' aaname='Service Level Benefits - In and Out of Network' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Service Level Benefits - In and Out of Network' /&gt;" Guid="dbff7ad9-3eec-4780-bd78-b8d371c9f04b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Extended Plan Benefits' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="784bb8f31d8d25006346f2a6ae5b8c8b.png" xmlns="">0TfINmTckRUK9FaPMPaCCrg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScrollSearchedElement</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

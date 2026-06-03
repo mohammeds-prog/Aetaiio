@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ClaimConnect - Patient Details and Ben",
+  "Type": "Screen",
+  "Id": "Jk0StE5bLE21L_RttG-xww",
+  "Reference": "PjwzYCNVLky9bKTzm76YzA/Jk0StE5bLE21L_RttG-xww",
+  "ParentRef": "PjwzYCNVLky9bKTzm76YzA/0jL_kL0_ukydW0Z0DROCiw",
+  "Created": "2026-03-11T19:43:02.7005002Z",
+  "Updated": "2026-03-11T19:43:02.7005002Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ExtractMetadataObjectReference ContentHash="KLkHMp29KEKmAumIBPVGZw" Value="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest'&gt;&lt;column name='Procedure Code' attr='fulltext' /&gt;&lt;column name='Percentage (Pat% / Ins%) and Co-Payment ($)' attr='fulltext' /&gt;&lt;column name='Frequency &amp;amp; Limitations' attr='fulltext' /&gt;&lt;column name='Message' attr='fulltext' /&gt;&lt;/extract-table&gt;" xmlns="http://schemas.uipath.com/workflow/activities/uix" />

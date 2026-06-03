@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_LrqwlowG0SHHAvr817OMw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/eligibility/EligSearchPage" CVScreenId="b122673e-6b93-4e23-b32c-9bb24aef9112" CvElementArea="1374, 806, 74, 32" CvTextArea="1386, 815, 50, 12" CvTextArgument="Continue" CvType="Button" DesignTimeRectangle="1376, 808, 70, 28" ElementType="Button" FullSelectorArgument="&lt;webctrl id='id4' tag='BUTTON' /&gt;" Guid="9f396ab7-3211-4225-830c-130b518e2915" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Start Eligibility' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="ab8a4a2f3f46095a2246881ac712cda3.png" xmlns="">0wRri49XqnUSdepEa8t1TTQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

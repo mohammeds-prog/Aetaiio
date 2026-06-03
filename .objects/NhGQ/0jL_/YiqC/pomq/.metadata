@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Group#",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "pomqIK-U4ku3G86j1Jym_w",
+  "Reference": "PjwzYCNVLky9bKTzm76YzA/pomqIK-U4ku3G86j1Jym_w",
+  "ParentRef": "PjwzYCNVLky9bKTzm76YzA/YiqCH75XVku1reSzXtslEA",
+  "Created": "2025-10-23T21:10:07.9911455Z",
+  "Updated": "2025-10-23T21:10:07.9911455Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

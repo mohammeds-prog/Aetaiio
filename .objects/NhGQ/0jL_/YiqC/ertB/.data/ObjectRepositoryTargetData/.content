@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="WLYAxKJMWUyd9PTqkczn2A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="50d7b240-0a9a-448a-b353-b9d83396cc43" CvTextArea="697, 506, 101, 12" CvTextArgument="SANJAY GANESH" CvType="Text" DesignTimeRectangle="692, 498, 180, 29" FuzzySelectorArgument="&lt;webctrl parentid='id44' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='TD' class='' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='SANJAY GANESH' /&gt;" Guid="ad2301d2-c159-4cfc-bd30-1f9377609406" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Eligibility Response' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="50d7b240-0a9a-448a-b353-b9d83396cc43" CvTextArea="697, 448, 35, 12" CvTextArgument="Name" CvType="Text" DesignTimeRectangle="692, 441, 180, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='id44' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='TH' class='' aaname='Name' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Name' /&gt;" Guid="fe4960d1-047a-4e9a-89a9-56e089fb508c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="71f135c16635222d06260a64c3c2dd0a.png" xmlns="">0ubv0OjS0TE6eQ8zeQOzO8A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

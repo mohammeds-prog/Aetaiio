@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wJNa9EiYm0mr9O61fPUzDQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/eligibility/EligSearchPage" CVScreenId="fed1668a-77ee-4a59-9678-a316e1eaa28c" CvElementArea="874, 548, 379, 30" CvType="InputBox" DesignTimeRectangle="882, 550, 344, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Select a Payer' tag='SPAN' type='' class='select2-chosen' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Select a Payer' /&gt;" Guid="b81123c2-f1c7-4f2e-9ec5-c4ca6185a9ba" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Start Eligibility' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="fed1668a-77ee-4a59-9678-a316e1eaa28c" CvTextArea="872, 529, 351, 12" CvTextArgument="Select the name of the payer that the patient is covered under." CvType="Text" DesignTimeRectangle="873, 527, 380, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl isleaf='1' parentid='idb' tag='DIV' type='' class='wraper wraper-mini muted' aaname=' &amp;#x9;&amp;#x9;&amp;#x9;&amp;#x9;Select the name of the payer that the patient is covered under. &amp;#x9;&amp;#x9;&amp;#x9;' matching:isleaf='fuzzy' fuzzylevel:isleaf='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Select the name of the payer that the patient is covered under.' /&gt;" Guid="e7a9e29a-a651-4075-87c6-1a281c5f8746" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="931a5df27405ae7959ccf61bb4282e75.png" xmlns="">0v-y4mQGlPkuTrGAVf08mMQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

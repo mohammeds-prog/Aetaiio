@@ -1,0 +1,36 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "CustomEntities",
+      "bundleOptions": {
+        "hash": "11044720630",
+        "bundleName": "fd11044720630",
+        "entitiesBundle": {
+          "Types": {
+            "FormData": {
+              "name": "FormData",
+              "properties": [
+                {
+                  "name": "PlanLevelRemarks",
+                  "type": {
+                    "ClrType": "System.String, System.Private.CoreLib"
+                  }
+                }
+              ],
+              "baseType": null
+            }
+          },
+          "version": 1
+        }
+      },
+      "entityAssemblyKey": {
+        "name": "UiPath.UIAutomationNext.Activities.Design.SWEntities.fd11044720630",
+        "hash": "MTEwNDQ3MjA2MzA",
+        "assemblyName": "fd11044720630.kKg1m3Hn5rG1xGE4F4FWvrA2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ClaimConnect - Extended Plan Benefits(1)",
+  "Type": "Screen",
+  "Id": "G7JBB2erHE68RVtHM76suw",
+  "Reference": "PjwzYCNVLky9bKTzm76YzA/G7JBB2erHE68RVtHM76suw",
+  "ParentRef": "PjwzYCNVLky9bKTzm76YzA/0jL_kL0_ukydW0Z0DROCiw",
+  "Created": "2025-10-22T21:22:30.9429023Z",
+  "Updated": "2025-10-22T21:22:30.9429023Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

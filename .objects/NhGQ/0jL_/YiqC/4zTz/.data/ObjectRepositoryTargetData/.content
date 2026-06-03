@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fVyVzJ_fH0e8iisfkCn_uA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="85b92e5d-efd0-4a6b-ae7b-02189874aced" CvElementArea="901, 685, 353, 27" CvType="InputBox" DesignTimeRectangle="900, 686, 354, 26" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='id66' tag='INPUT' type='text' class='' placeholder='Maximize your return by including up to 55 codes.' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="4e4b90c1-ed06-47f4-bf87-3b4632d3dec6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Patient Details and Benefit Search' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="85b92e5d-efd0-4a6b-ae7b-02189874aced" CvTextArea="1029, 669, 88, 14" CvTextArgument="Single Category" CvType="Text" DesignTimeRectangle="1030, 669, 86, 14" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Single Category' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Single Category' /&gt;" Guid="1e7ecb82-5748-42da-8286-54973cda683b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a2218a681902d332c6c51821d82bf00a.png" xmlns="">0TqWTWvH900ueEwwrkWAH6A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

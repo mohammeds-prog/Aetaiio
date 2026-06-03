@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Extract Table Data(3)",
+  "Type": "Element",
+  "Id": "sMyR_xZKKEa-6g_-F7Jf1g",
+  "Reference": "PjwzYCNVLky9bKTzm76YzA/sMyR_xZKKEa-6g_-F7Jf1g",
+  "ParentRef": "PjwzYCNVLky9bKTzm76YzA/YiqCH75XVku1reSzXtslEA",
+  "Created": "2025-10-24T17:54:51.6705476Z",
+  "Updated": "2025-10-24T17:54:51.6705476Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

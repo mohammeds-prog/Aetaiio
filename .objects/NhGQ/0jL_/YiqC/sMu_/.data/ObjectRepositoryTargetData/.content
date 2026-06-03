@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ejM8xI2HnUaS-fTMOtLBPg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="870474b2-8d7d-4653-9aea-52d83632dd6f" CvElementArea="1026, 778, 96, 31" CvTextArea="1037, 787, 74, 12" CvTextArgument="View Benefits" CvType="Button" DesignTimeRectangle="1028, 780, 93, 28" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='id53' tag='A' /&gt;" Guid="b957df0b-b47d-40eb-bc42-fa2e7a2a56c6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Patient Details and Benefit Search' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="9790593e6e1c06117df98a35e9662469.png" xmlns="">0jU_GEBSgVE2UBTxZ4wJdwA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

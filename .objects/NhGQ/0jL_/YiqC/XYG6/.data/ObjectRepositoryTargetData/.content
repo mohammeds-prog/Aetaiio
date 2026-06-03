@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zDI_B-VbFUO_8p5oyaUGqw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="claimconnect.dentalxchange.com/dci/wicket/page" CVScreenId="d96ffd12-3411-4d3c-b0e5-a95278e71fb6" CvElementArea="1138, 668, 18, 18" CvType="RadioButton" DesignTimeRectangle="1141, 670, 13, 13" ElementType="RadioButton" FuzzySelectorArgument="&lt;webctrl aaname='Procedure Code' tag='INPUT' type='radio' class='wicket-id4e' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="da56ebc0-62e6-4e23-b8f2-a2833b049d8c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ClaimConnect - Patient Details and Benefit Search' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d96ffd12-3411-4d3c-b0e5-a95278e71fb6" CvTextArea="1160, 669, 89, 12" CvTextArgument="Procedure Code" CvType="Text" DesignTimeRectangle="1161, 669, 87, 14" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Procedure Code' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Procedure Code' /&gt;" Guid="726b9905-5589-47fa-a964-c3eb8606ebcf" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="cc57d94230eea0d7972201c3077860f1.png" xmlns="">0XUsytnUphEm4xR5x8SijbQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
